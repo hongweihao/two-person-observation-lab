@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>回しても伝わる言葉 · 観察ラボ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><a href="index.html">Two-person observation lab</a>
+</header>
+<h1>回しても伝わる言葉</h1>
+<p>話し手は赤と緑の線から一本を選び、色を言わずに場所を説明します。聞き手は、説明を聞いてから線を選んでください。手の向きが変わっても伝わるでしょうか。</p>
+<div class="figure">
+<svg viewBox="0 0 200 200" role="img" aria-labelledby="handTitle">
+<title id="handTitle">指先が上を向いた手の図。赤い線は親指側、緑の線は小指側。</title>
+<g class="diagram" id="hand">
+<path d="M68 166 Q49 153 45 130L28 91Q24 78 33 75Q39 73 47 87L59 103L55 52Q54 40 63 39Q71 38 73 50L79 76L75 36Q75 23 85 23Q94 23 94 37L98 72L98 28Q98 15 108 17Q116 17 117 31L117 75L121 40Q124 29 132 32Q141 34 138 47L136 94L143 65Q146 53 154 56Q162 59 158 72L152 111Q149 145 128 164L128 176H68Z" fill="#f4dbc0" stroke="#684e44" stroke-width="2"/>
+<path d="M67 113Q80 114 88 144" fill="none" stroke="#a54331" stroke-width="5" stroke-linecap="round"/>
+<path d="M109 111Q123 107 136 99" fill="none" stroke="#196652" stroke-width="5" stroke-linecap="round"/>
+</g>
+</svg>
+</div>
+<button id="rotate">図を右に90度回す</button>
+<button id="cue">説明の例を出す</button>
+<p id="result" class="result" aria-live="polite">最初の目印は親指です。「画面の左側」を使わずに説明してみましょう。</p>
+<div class="more">
+<p>自分の手の写真を使って娯楽用のカードを作るには、<a href="https://linkinstant.jp/ja">観掌の日本語版</a>を開いてください。追加の読み物には有料のものがあります。</p>
+<small>この図と遊び方は観掌の運営チームが制作しました。</small>
+</div>
+</main>
+<script src="hand.js" defer>
+</script>
+</body>
+</html>

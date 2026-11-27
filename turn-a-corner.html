@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Turn a corner · Two-person observation lab</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><a href="index.html">Two-person observation lab</a>
+</header>
+<h1>Turn a corner</h1>
+<p>The small white square marks the triangle’s right angle. Before rotating the paper, predict where the marked corner will move. Tell your partner why.</p>
+<div class="figure">
+<svg viewBox="0 0 200 200" role="img" aria-labelledby="diagramTitle">
+<title id="diagramTitle">Right angle in the top-left corner</title>
+<rect x="16" y="16" width="168" height="168" rx="5" fill="#e5eee2" stroke="#7e9581"/>
+<g class="diagram" id="triangle">
+<path d="M35 35H165L35 165Z" fill="#237967"/>
+<path d="M35 50H50V35" fill="none" stroke="white" stroke-width="4"/>
+</g>
+<circle cx="100" cy="100" r="3" fill="#8a3e2b"/>
+</svg>
+</div>
+<h2 id="question">After one clockwise quarter turn?</h2>
+<div class="options" aria-labelledby="question">
+<button data-pos="0">Top left</button>
+<button data-pos="1">Top right</button>
+<button data-pos="2">Bottom right</button>
+<button data-pos="3">Bottom left</button>
+</div>
+<p id="result" class="result" aria-live="polite">Choose a corner to test your prediction.</p>
+<button id="next" disabled>Next turn</button>
+<div class="more">
+<p>Try moving a few pieces together on the <a href="https://brainbreaklab.com/games/tangram/">Brain Break Lab tangram board</a>. Can you describe the movement without pointing?</p>
+<small>Made by the Brain Break Lab team.</small>
+</div>
+</main>
+<script src="turn.js" defer>
+</script>
+</body>
+</html>
